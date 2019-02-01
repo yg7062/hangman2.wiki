@@ -7,7 +7,8 @@ A well designed user friendly web interface, At each level the game must randoml
 * Javascript was used as it check whether the answer is correct or not, if its not correct than it draw diagram as hangman by using body parts function  .
 * API was used so it can remember the user who can stop the game and resume the game later.
 
-<a href="https://ibb.co/Gxk5RvG"><img src="https://i.ibb.co/Gxk5RvG/Front-Page.jpg" alt="Front-Page" border="0"></a><tr> <a href="https://ibb.co/MN78khK"><img src="https://i.ibb.co/MN78khK/After-Click-on-Start.jpg" alt="After-Click-on-Start" border="0"></a> <br>
+<a href="https://ibb.co/Gxk5RvG"><img src="https://i.ibb.co/Gxk5RvG/Front-Page.jpg" alt="Front-Page" border="0"></a>
+<a href="https://ibb.co/MN78khK"><img src="https://i.ibb.co/MN78khK/After-Click-on-Start.jpg" alt="After-Click-on-Start" border="0"></a> <br>
  <a href="https://ibb.co/dGDWY6w"><img src="https://i.ibb.co/dGDWY6w/Levels.jpg" alt="Levels" border="0"></a> 
 <a href="https://ibb.co/V2GKh0r"><img src="https://i.ibb.co/V2GKh0r/Second-Page.jpg" alt="Second-Page" border="0"></a>
 <a href="https://ibb.co/zVyXNz6"><img src="https://i.ibb.co/zVyXNz6/Message.jpg" alt="Message" border="0"></a> 
