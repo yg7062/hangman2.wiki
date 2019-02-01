@@ -6,3 +6,5 @@ A well designed user friendly web interface, At each level the game must randoml
 * Mysql was used so that it can store categories,questions as hint, answers,how many user played game or resume the game.
 * Javascript was used as it check whether the answer is correct or not, if its not correct than it draw diagram as hangman by using body parts function  .
 * API was used so it can remember the user who can stop the game and resume the game later.
+
+![](https://ibb.co/Gxk5RvG)
